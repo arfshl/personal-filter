@@ -1,8 +1,8 @@
 [Adblock Plus 3.11]
-! Version: 202607181238
+! Version: 202607181240
 ! Title: adblockrules-ubo
 ! Description: adblockrules-ubo unified filter
-! Last modified: 18 Jul 2026 12:38 UTC
+! Last modified: 18 Jul 2026 12:40 UTC
 ! Expires: 1 days (update frequency)
 ! Homepage: https://github.com/arfshl/adblockrules
 ! License: https://raw.githubusercontent.com/arfshl/adblockrules/main/LICENSE
