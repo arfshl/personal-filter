@@ -10,7 +10,7 @@
 
 %include https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/platforms/android/filters/101.txt%
 
-%include https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/platforms/android/filters/11.txt%
+%include https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/platforms/android/filters/11_optimized.txt%
 
 %include https://raw.githubusercontent.com/ABPindo/indonesianadblockrules/master/subscriptions/abpindo.txt%
 
@@ -20,8 +20,6 @@
 
 %include https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/platforms/android/filters/118_optimized.txt%
 
-%include https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/refs/heads/master/platforms/android/filters/17.txt%
+%include https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/refs/heads/master/platforms/android/filters/17_optimized.txt%
 
 %include https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/platforms/android/filters/241_optimized.txt%
-
-%include https://raw.githubusercontent.com/DandelionSprout/adfilt/master/BrowseWebsitesWithoutLoggingIn.txt%
