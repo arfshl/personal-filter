@@ -1,6 +1,8 @@
 name: generate-filter
 
 on:
+  schedule:
+    - cron: '0 2 * * *' # cron every 9am gmt +7
   workflow_dispatch:
   push:
     branches:
