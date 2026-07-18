@@ -42,15 +42,9 @@ jobs:
       run: |
          npm install -g fop-cli
 
-    - name: Fetch filterlists from source URLs
+    - name: Build filter
       run: |
-        mkdir -p subscriptions/
-        flrender -i adblockrules=. templates/adblockrules-dns.template subscriptions/adblockrules-dns.txt
-        flrender -i adblockrules=. templates/adblockrules-ubo.template subscriptions/adblockrules-ubo.txt
-
-    - name: Filter orderer and preener
-      run: |
-        fop -n subscriptions/
+        bash scripts/build.sh
         
     - name: Commit and push changes
       run: |

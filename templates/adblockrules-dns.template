@@ -8,8 +8,8 @@
 
 %include adblockrules:src/custom-dns.txt%
 
-%include https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/pro.mini.txt%
+%include adblockrules:src/external/cdn.jsdelivr.net-pro.mini.txt%
 
-%include https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/tif.mini.txt%
+%include adblockrules:src/external/cdn.jsdelivr.net-tif.mini.txt%
 
-%include https://raw.githubusercontent.com/AdguardTeam/HostlistsRegistry/refs/heads/main/assets/engines_safe_search.txt%
+%include adblockrules:src/external/AdguardTeam-engines_safe_search.txt%
