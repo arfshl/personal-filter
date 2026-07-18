@@ -1,6 +1,10 @@
 # adblockrules
 Curated, optimized, effective combinations of AdGuard DNS and uBlock Origin filters from trusted sources that used by all of my device
 
+| uBlock Origin filters | DNS filters |
+|---|---|
+| [Subscribe](https://subscribe.adblockplus.org/?location=https://cdn.jsdelivr.net/gh/arfshl/adblockrules@main/subscriptions/adblockrules-ubo.txt&title=adblockrules-ubo) [RAW file](https://cdn.jsdelivr.net/gh/arfshl/adblockrules@main/subscriptions/adblockrules-ubo.txt) | [Subscribe](https://subscribe.adblockplus.org/?location=https://cdn.jsdelivr.net/gh/arfshl/adblockrules@main/subscriptions/adblockrules-dns.txt&title=adblockrules-dns) [RAW file](https://subscribe.adblockplus.org/?location=https://cdn.jsdelivr.net/gh/arfshl/adblockrules@main/subscriptions/adblockrules-dns.txt) |
+
 #### Compatible with:
 
 1. DNS filter:
