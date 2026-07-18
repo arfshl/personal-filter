@@ -1,0 +1,33 @@
+[Adblock Plus 2.0]
+! Version: 202607181220
+! Title: adblockrules-dns
+! Description: adblockrules-dns unified filter
+! Last modified: 18 Jul 2026 12:20 UTC
+! Expires: 1 days (update frequency)
+! Homepage: https://github.com/arfshl/adblockrules
+! License: https://raw.githubusercontent.com/arfshl/adblockrules/main/LICENSE
+! *** adblockrules:src/custom-dns.txt ***
+! AdGuard DNS custom filter additions
+! Blocks IDN Homographs domain
+xn--*.
+! Phishing BCA
+bca-*.
+! Blocks Tor2Web
+.onion.
+.tor.pm
+! Fix Microsoft Internet status
+||msftconnecttest.com^$dnsrewrite=noerror;a;23.53.118.114
+! Block Hardcoded DNS
+||cloudflare-dns.com^
+||dns.google^
+||dns.quad9.net^
+! YouTube History fix
+@@||s.youtube.com^
+! Block anthropic tracker
+||api.segment.io^
+! Block Brave Ads
+||ads-admin.brave.com
+||ads-admin.brave.software
+||ads-admin.bravesoftware.com
+||ads.brave.software
+! *** adblockrules:src/external/cdn.jsdelivr.net-pro.mini.txt ***
