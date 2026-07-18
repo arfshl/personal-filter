@@ -1,0 +1,11 @@
+ AdGuard DNS custom filter additions (services)
+
+! OnlyFans
+*onlyfans.com
+! Tinder
+*tinder*.com
+! MiChat
+*michat.sg
+! Bigo Live
+bigo*.sg
+bigo*.tv

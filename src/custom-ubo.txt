@@ -1,0 +1,14 @@
+! uBlock Origin custom filter additions
+
+! Google Login Popup
+###credential_picker_container
+###credential_picker_iframe
+||accounts.google.com/gsi/iframe/select$subdocument
+! google language settings
+google.com###slim_appbar > div
+
+! Fandom Age Personalization
+fandom.com##.AgeGateDialog-module_modal__huX7o
+
+! Block Brave Ads
+||ads.brave.com^$third-party

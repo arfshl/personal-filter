@@ -1,0 +1,31 @@
+! AdGuard DNS custom filter additions
+
+! Blocks IDN Homographs domain
+*xn--*.*
+
+! Phishing BCA
+bca-*.*
+
+! Blocks Tor2Web
+*.onion.*
+*.tor.pm*
+
+! Fix Microsoft Internet status
+||msftconnecttest.com^$dnsrewrite=noerror;a;23.53.118.114
+
+! Block Hardcoded DNS
+||cloudflare-dns.com^
+||dns.google^
+||dns.quad9.net^
+
+! YouTube History fix
+@@||s.youtube.com^
+
+! Block anthropic tracker
+||api.segment.io^
+
+! Block Brave Ads
+||ads.brave.software
+||ads-admin.bravesoftware.com
+||ads-admin.brave.com
+||ads-admin.brave.software
