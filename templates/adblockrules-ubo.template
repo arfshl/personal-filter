@@ -8,37 +8,7 @@
 
 %include adblockrules:src/custom-ubo.txt%
 
-%include https://raw.githubusercontent.com/uBlockOrigin/uAssets/master/filters/filters.txt%
-
-%include https://raw.githubusercontent.com/uBlockOrigin/uAssets/master/filters/filters-2020.txt%
-
-%include https://raw.githubusercontent.com/uBlockOrigin/uAssets/master/filters/filters-2021.txt%
-
-%include https://raw.githubusercontent.com/uBlockOrigin/uAssets/master/filters/filters-2022.txt%
-
-%include https://raw.githubusercontent.com/uBlockOrigin/uAssets/master/filters/filters-2023.txt%
-
-%include https://raw.githubusercontent.com/uBlockOrigin/uAssets/master/filters/filters-2024.txt%
-
-%include https://raw.githubusercontent.com/uBlockOrigin/uAssets/master/filters/filters-2025.txt%
-
-%include https://raw.githubusercontent.com/uBlockOrigin/uAssets/master/filters/filters-2026.txt%
-
-%include https://raw.githubusercontent.com/uBlockOrigin/uAssets/master/filters/filters-general.txt%
-
-%include https://raw.githubusercontent.com/uBlockOrigin/uAssets/master/filters/badware.txt%
-
-%include https://raw.githubusercontent.com/uBlockOrigin/uAssets/master/filters/resource-abuse.txt%
-
-%include https://raw.githubusercontent.com/uBlockOrigin/uAssets/master/filters/unbreak.txt%
-
-%include https://raw.githubusercontent.com/uBlockOrigin/uAssets/master/filters/quick-fixes.txt%
-
-%include https://raw.githubusercontent.com/uBlockOrigin/uAssets/master/filters/ubo-link-shorteners.txt%
-
-%include https://raw.githubusercontent.com/uBlockOrigin/uAssets/master/filters/privacy-removeparam.txt%
-
-%include https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/platforms/android/filters/2.txt%
+%include https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/platforms/android/filters/101.txt%
 
 %include https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/platforms/android/filters/11.txt%
 
@@ -48,36 +18,8 @@
 
 %include https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/platforms/android/filters/208_optimized.txt%
 
-%include https://raw.githubusercontent.com/brave/adblock-lists/master/brave-unbreak.txt%
-
-%include https://raw.githubusercontent.com/brave/adblock-lists/master/brave-lists/brave-specific.txt%
-
-%include https://raw.githubusercontent.com/brave/adblock-lists/master/brave-lists/brave-social.txt%
-
-%include https://raw.githubusercontent.com/brave/adblock-lists/master/brave-lists/brave-android-specific.txt%
-
-%include https://raw.githubusercontent.com/brave/adblock-lists/master/brave-lists/brave-sugarcoat.txt%
-
 %include https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/platforms/android/filters/118_optimized.txt%
 
-%include https://raw.githubusercontent.com/uBlockOrigin/uAssets/master/filters/privacy.txt%
-
-%include https://raw.githubusercontent.com/brave/adblock-lists/master/brave-lists/brave-ios-specific.txt%
-
-%include https://raw.githubusercontent.com/brave/adblock-lists/master/brave-lists/brave-firstparty.txt%
-
-%include https://raw.githubusercontent.com/brave/adblock-lists/master/brave-lists/brave-firstparty-regional.txt%
-
-%include https://raw.githubusercontent.com/brave/adblock-lists/master/brave-lists/embed-exceptions-facebook.txt%
-
-%include https://raw.githubusercontent.com/brave/adblock-lists/master/brave-lists/embed-exceptions-twitter.txt%
-
-%include https://raw.githubusercontent.com/brave/adblock-lists/master/brave-lists/embed-exceptions-linkedin.txt%
-
 %include https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/platforms/android/filters/241_optimized.txt%
-
-%include https://raw.githubusercontent.com/uBlockOrigin/uAssets/master/filters/annoyances-cookies.txt%
-
-%include https://raw.githubusercontent.com/brave/adblock-lists/master/brave-lists/brave-cookie-specific.txt%
 
 %include https://raw.githubusercontent.com/DandelionSprout/adfilt/master/BrowseWebsitesWithoutLoggingIn.txt%
