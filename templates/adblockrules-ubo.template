@@ -8,7 +8,7 @@
 
 %include adblockrules:src/custom-ubo.txt%
 
-%include https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/platforms/android/filters/101.txt%
+%include https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/platforms/android/filters/101_optimized.txt%
 
 %include https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/platforms/android/filters/11_optimized.txt%
 
