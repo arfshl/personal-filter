@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Version: 202607181240
+! Version: 202607181432
 ! Title: adblockrules-dns
 ! Description: adblockrules-dns unified filter
-! Last modified: 18 Jul 2026 12:40 UTC
+! Last modified: 18 Jul 2026 14:32 UTC
 ! Expires: 1 days (update frequency)
 ! Homepage: https://github.com/arfshl/adblockrules
 ! License: https://raw.githubusercontent.com/arfshl/adblockrules/main/LICENSE
@@ -30,7 +30,7 @@ bca-*.
 ||ads-admin.brave.software
 ||ads-admin.bravesoftware.com
 ||ads.brave.software
-! *** adblockrules:src/external/gh-pro.mini.txt ***
+! *** https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/pro.mini.txt ***
 [Adblock Plus]
 ! Title: HaGeZi's Pro mini DNS/Browser Blocklist
 ! Description: Size-optimised version for DNS/Browser adblockers, e.g. for devices with less RAM. This list only contains domains from the Pro full that have been found on Top 1/10M lists (Umbrella, Cloudflare, Tranco, Chrome, BuiltWith, Majestic, DomCop).
@@ -74485,7 +74485,7 @@ bca-*.
 ||zzz-log-upload-os.hoyoverse.com^
 ||zzz-log-upload.mihoyo.com^
 ||zzzperform.com^
-! *** adblockrules:src/external/gh-tif.mini.txt ***
+! *** https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/tif.mini.txt ***
 [Adblock Plus]
 ! Title: HaGeZi's Threat Intelligence Feeds DNS Blocklist - mini version
 ! Description: Increases security! Blocks Malware, Spam, Scam and Phishing.
@@ -226419,7 +226419,7 @@ bca-*.
 ||zzzwowosss.com^
 ||zzzzahodim.com^
 ||zzzzzzzkplpllllpppllpppl.com^
-! *** adblockrules:src/external/AdguardTeam-engines_safe_search.txt ***
+! *** https://raw.githubusercontent.com/AdguardTeam/HostlistsRegistry/refs/heads/main/assets/engines_safe_search.txt ***
 #AdGuardSearchEngineSafeSearchRewrites
 #Bing
 #Brave
