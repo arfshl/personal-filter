@@ -48,7 +48,9 @@ jobs:
         flrender -i templates/adblockrules-ubo.template subscriptions/adblockrules-ubo.txt
 
     - name: Filter orderer and preener
+      run: |
         fop -n subscriptions/
+        
     - name: Commit and push changes
       run: |
         TIMESTAMP=$(date -u +"%Y%m%d %H:%M UTC")
