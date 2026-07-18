@@ -1,10 +1,37 @@
-# filterlist
-My Personal adblock and DNS filter list
+# adblockrules
+Curated, optimized, effective combinations of AdGuard DNS and uBlock Origin filters from trusted sources that used by all of my device
 
-### Feature
-- Blocks Tor2Web
-- Blocks IDN Homographs domain
-- Unblock necessary services for my devices
-- Partially block local phishing in my region
-- Hide websites element i dont like to see or annoying for me (Adblock)
-- Generate filter set for AdGuard Android user filter
+#### Compatible with:
+
+1. DNS filter:
+- AdGuard Apps
+- AdGuard Home
+
+2. uBlock Origin filters:
+- uBlock Origin
+- Brave Browser
+- AdGuard Apps and Browser Extensions
+
+#### Feature
+
+1. DNS filters:
+- Block Ads and Trackers
+- Block Malware domains
+- Safesearch Enforcing
+
+2. uBlock Origin filters:
+- Block Ads and Trackers
+- Block Malware domains
+- Block GDPR Cookie consent
+- Remove tracking URL parameters
+
+Plus Custom:
+- Blocks Tor2Web (DNS)
+- Blocks IDN Homographs domain (DNS)
+- Unblock necessary services for my devices (separated)
+- Partially block local phishing in my region (DNS)
+- Hide websites element i dont like to see or annoying for me (uBlock Origin)
+
+[Sources](https://github.com/arfshl/adblockrules/tree/main/templates)
+
+Depedency: [pythin-abp](http://github.com/adblockplus/python-abp) [fop-rs](https://github.com/ryanbr/fop-rs)
