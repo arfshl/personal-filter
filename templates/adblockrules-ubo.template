@@ -6,7 +6,7 @@
 ! Homepage: https://github.com/arfshl/adblockrules
 ! License: https://raw.githubusercontent.com/arfshl/adblockrules/main/LICENSE
 
-%include src/custom-ubo.txt%
+%include adblockrules:src/custom-ubo.txt%
 
 %include https://raw.githubusercontent.com/uBlockOrigin/uAssets/master/filters/filters.txt%
 

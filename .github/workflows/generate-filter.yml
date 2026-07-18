@@ -33,7 +33,7 @@ jobs:
 
 
     - name: Set up Node.js
-      uses: actions/setup-node@v6
+      uses: actions/setup-node@v7
       with:
         node-version: 'lts/*'
 
@@ -44,8 +44,8 @@ jobs:
     - name: Fetch filterlists from source URLs
       run: |
         mkdir -p subscriptions/
-        flrender -i templates/adblockrules-dns.template subscriptions/adblockrules-dns.txt
-        flrender -i templates/adblockrules-ubo.template subscriptions/adblockrules-ubo.txt
+        flrender -i adblockrules=./templates adblockrules-dns.template subscriptions/adblockrules-dns.txt
+        flrender -i adblockrules=./templates adblockrules-ubo.template subscriptions/adblockrules-ubo.txt
 
     - name: Filter orderer and preener
       run: |
