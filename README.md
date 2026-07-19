@@ -1,4 +1,4 @@
-# filterlist
+# personal-filter
 My Personal adblock and DNS filter list
 
 ### Feature
