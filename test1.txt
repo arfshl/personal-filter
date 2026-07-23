@@ -1,4 +1,4 @@
-[Adblock Plus 3.13]
+[Adblock Plus 3.13] #
 ! Version: 202606201254
 ! Title: ABPindo - Annoyances
 ! Description: Filter tambahan untuk ABPindo berupa elemen UI yang mengganggu seperti popup/overlay non iklan atau pemutar video otomatis pada situs berbahasa Indonesia.
