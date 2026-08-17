@@ -1,7 +1,7 @@
 [Adblock Plus 2.0]
-! Version: 26062026
+! Version: 17082026
 ! Title: Personal Filter (DNS)
-! Last Modified: 26 Mar 2026
+! Last Modified: 17 Aug 2026
 ! Homepage: https://github.com/arfshl/filterlist
 ! Description: Used for AdGuard DNS, and AdGuard Home
 ! Expires: 1 days
@@ -35,3 +35,6 @@ bca-*.*
 ||ads-admin.bravesoftware.com
 ||ads-admin.brave.com
 ||ads-admin.brave.software
+
+! Unblock silayar UT media attachment
+@@||utdastorage.z23.web.core.windows.net^$important
