@@ -1,7 +1,7 @@
 [Adblock Plus 2.0]
-! Version: 05072026
+! Version: 15122026
 ! Title: Personal Filter (Adblock)
-! Last Modified: 19 Jul 2026
+! Last Modified: 15 Dec 2026
 ! Homepage: https://github.com/arfshl/filterlist
 ! Description: Filter used by uBlock Origin and AdGuard
 ! Expires: 1 days
