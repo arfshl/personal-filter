@@ -15,3 +15,6 @@ google.com###slim_appbar > div
 
 ! Fandom Age Personalization
 fandom.com##.AgeGateDialog-module_modal__huX7o
+
+myut.ut.ac.id##.duration-500.transition-opacity.animate-\[popIn_0\.45s_cubic-bezier\(\.4\,0\,\.2\,1\)\].shadow-2xl.p-5.rounded-2xl.border-gray-200.border.bg-white.max-w-\[90vw\].w-\[340px\]
+
